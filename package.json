@@ -1,0 +1,15 @@
+{
+  "name": "prd-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "아이디어 메모 → 리서치 → PRD 작성 → 검토 루프 → 병렬 변환(유저 스토리/태스크/기술 스펙) 멀티 에이전트 파이프라인",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@notionhq/client": "^2.2.16"
+  }
+}
